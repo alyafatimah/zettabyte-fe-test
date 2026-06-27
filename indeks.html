@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Pricing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+    <h1>Simple Pricing!</h1>
+    <p>The most advanced customer support tools with affordable pricing.</p>
+</div>
+
+<div class="pricing">
+
+    <div class="card" onclick="selectCard(this)">
+        <div class="header">BASIC</div>
+
+        <div class="price">
+            <span>$</span>4
+            <small>/month</small>
+        </div>
+
+        <div class="features">
+            <p>10 Projects</p>
+            <p>10 Pages</p>
+            <p>100 Mb Disk Space</p>
+        </div>
+
+        <button onclick="buy(event)">BUY NOW</button>
+    </div>
+
+    <div class="card" onclick="selectCard(this)">
+        <div class="header">
+            STANDARD
+            <small>Save 15%</small>
+        </div>
+
+        <div class="price">
+            <span>$</span>8
+            <small>/month</small>
+        </div>
+
+        <div class="features">
+            <p>20 Projects</p>
+            <p>20 Pages</p>
+            <p>200 Mb Disk Space</p>
+        </div>
+
+        <button onclick="buy(event)">BUY NOW</button>
+    </div>
+
+    <div class="card" onclick="selectCard(this)">
+        <div class="header">ADVANCED</div>
+
+        <div class="price">
+            <span>$</span>12
+            <small>/month</small>
+        </div>
+
+        <div class="features">
+            <p>40 Projects</p>
+            <p>40 Pages</p>
+            <p>500 Mb Disk Space</p>
+        </div>
+
+        <button onclick="buy(event)">BUY NOW</button>
+    </div>
+
+</div>
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq">
+    <div>
+        <h4>How does free trial work?</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+
+    <div>
+        <h4>Can I cancel anytime?</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
